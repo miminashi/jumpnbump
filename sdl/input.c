@@ -50,7 +50,7 @@ void update_player_actions(void)
 		tmp = (key_pressed(KEY_PL1_RIGHT) == 1) || JOY_RIGHT(3);
 		if (tmp != player[0].action_right)
 			tellServerPlayerMoved(0, MOVEMENT_RIGHT, tmp);
-		tmp = (key_pressed(KEY_PL1_JUMP) == 1) || JOY_JUMP(3);
+		tmp = (key_pressed(KEY_PL1_JUMP) == 1) || (key_pressed(KEY_PL1_JUMP_ALT) == 1) || JOY_JUMP(3);
 		if (tmp != player[0].action_up)
 			tellServerPlayerMoved(0, MOVEMENT_UP, tmp);
 
@@ -90,7 +90,7 @@ void update_player_actions(void)
 		tmp = (key_pressed(KEY_PL1_RIGHT) == 1) || JOY_RIGHT(0);
 		if (tmp != player[client_player_num].action_right)
 			tellServerPlayerMoved(client_player_num, MOVEMENT_RIGHT, tmp);
-		tmp = (key_pressed(KEY_PL1_JUMP) == 1) || JOY_JUMP(0);
+		tmp = (key_pressed(KEY_PL1_JUMP) == 1) || (key_pressed(KEY_PL1_JUMP_ALT) == 1) || JOY_JUMP(0);
 		if (tmp != player[client_player_num].action_up)
 			tellServerPlayerMoved(client_player_num, MOVEMENT_UP, tmp);
 	}
