@@ -1,5 +1,7 @@
 # Jump 'n Bump
 
+English | [日本語](README.ja.md)
+
 ![Screenshot](/dist/screenshot.png "Screenshot")
 
 This is a game for the whole family. You play cute fluffy little bunnies and
